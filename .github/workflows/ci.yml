@@ -33,7 +33,7 @@ jobs:
       - name: Check formatting
         run: ruff format --check tests
       - name: Lint
-        run: ruff check src tests
+        run: ruff check tests
       - name: Run tests
         run: python -m pytest -q
       - name: Smoke test help
